@@ -1,8 +1,8 @@
 ## Art. 412-ter
 
-(Arbitrato previsto dai contratti collettivi).
+Arbitrato irrituale previsto dai contratti collettivi
 
-Se il tentativo di conciliazione non riesce o comunque e' decorso il termine previsto nel primo comma dell'articolo 410-bis, le parti possono concordare di deferire ad arbitri la risoluzione della controversia, anche tramite l'organizzazione sindacale alla quale aderiscono o abbiano conferito mandato, se i contratti o accordi collettivi nazionali di lavoro prevedono tale facolta' e stabiliscono:
+Se il tentativo di conciliazione non riesce o comunque e' decorso il termine previsto per l'espletamento, le parti possono concordare di deferire ad arbitri la risoluzione della controversia, anche tramite l'organizzazione sindacale alla quale aderiscono o abbiano conferito mandato, se i contratti o accordi collettivi nazionali di lavoro prevedono tale facolta' e stabiliscono:
 
 a) le modalita' della richiesta di devoluzione della controversia al collegio arbitrale e il termine entro il quale l'altra parte puo' aderirvi;
 
