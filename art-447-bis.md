@@ -2,7 +2,7 @@
 
 (Norme applicabili alle controversie in materia di locazione, di comodato e di affitto)
 
-Le controversie di cui all'articolo 8, secondo comma numero 3) sono disciplinate dagli articoli 414, 415, 416, 417, 418, 419, 420 e 421 primo comma 422, 423, primo e terzo comma, 424, 425, 426, 427, 428 e 429 primo e secondo comma 430, 433, 434 435, 436, 437, 438, 439, 440, 441, in quanto applicabili.
+Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414, 415, 416, 417, 418, 419, 420, 421, primo comma, 422, 423, primo e terzo comma, 424, 425, 426, 427, 428, 429, primo e secondo comma, 430, 433, 434, 435, 436, 437, 438, 439, 440, 441, in quanto applicabili.
 
 Per le controversie relative ai rapporti di cui all'articolo 8, secondo comma, numero 3), e' competente il guidice del luogo dove si trova la cosa. Sono nulle le clausole di deroga alla competenza.
 

@@ -6,7 +6,7 @@ Quando vi e' causa pendente per il merito la domanda deve essere proposta al giu
 
 Se la causa pende davanti al tribunale la domanda si propone all'istruttore oppure, se questi non e' ancora designato o il giudizio e' sospeso o interrotto, al presidente, il quale provvede ai sensi dell'ultimo comma dell'articolo 669-ter.
 
-Se la causa pende davanti al conciliatore, la domanda si propone al pretore.
+Se la causa pende davanti al conciliatore, la domanda si propone al tribunale.
 
 In pendenza dei termini per proporre l'impugnazione la domanda si propone al giudiche che ha pronunziato la sentenza.
 

@@ -4,7 +4,7 @@
 
 Contro l'ordinanza con la quale, prima dell'inizio o nel corso della causa di merito, sia stato concesso un provvedimento cautelare e' ammesso reclamo nei termini previsti dall'articolo 739, secondo comma.
 
-Il reclamo contro i provvedimenti del pretore si propone al tribunale, quello contro i provvedimenti del giudice singolo del tribunale si propone al collegio, del quale non puo' far parte il guidice che ha emanato il provvedimento reclamato. Quando il provvedimento cautelare e' stato emesso dalla Corte d'Appello, il reclamo si propone ad altra sezione della stessa Corte o, in mancanza, alla Corte d'Appello piu' vicina.
+Il reclamo ... contro i provvedimenti del giudice singolo del tribunale si propone al collegio, del quale non puo' far parte il guidice che ha emanato il provvedimento reclamato. Quando il provvedimento cautelare e' stato emesso dalla Corte d'Appello, il reclamo si propone ad altra sezione della stessa Corte o, in mancanza, alla Corte d'Appello piu' vicina.
 
 Il procedimento e' disciplinato dagli articoli 737 e 738.
 

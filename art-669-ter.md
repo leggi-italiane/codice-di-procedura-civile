@@ -4,8 +4,8 @@
 
 Prima dell'inizio della causa di merito la domanda si propone al giudice competente a conoscere del merito.
 
-Se competente per la causa di merito e' il conciliatore, la domanda si propone al pretore.
+Se competente per la causa di merito e' il conciliatore, la domanda si propone al tribunale.
 
 Se il giudice italiano non e' competente a conoscere la causa di merito, la domanda si propone al giudice, che sarebbe competente per materia o valore, del luogo in cui deve essere eseguito il provvedimento cautelare.
 
-A seguito della presentazione del ricorso il cancelliere forma il fascicolo d'ufficio e lo presenta senza ritardo al presidente del tribunale o al pretore dirigente il quale designa il magistrato cui e' affidata la trattazione del procedimento.
+A seguito della presentazione del ricorso il cancelliere forma il fascicolo d'ufficio e lo presenta senza ritardo al presidente del tribunale ... il quale designa il magistrato cui e' affidata la trattazione del procedimento.
