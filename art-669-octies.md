@@ -7,3 +7,5 @@ L'ordinanza di accoglimento, ove la domanda sia stata proposta prima dell'inizio
 In mancanza di fissazione del termine da parte del giudice, la causa di merito deve essere iniziata entro il termine perentorio di trenta giorni.
 
 Il termine decorre dalla pronuncia dell'ordinanza se avvenuta in udienza o altrimenti dalla sua comunicazione.
+
+Nel caso in cui la controversia sia oggetto di compromesso o di clausola compromissoria, la parte, nei termini di cui ai commi precedenti, deve notificare all'altra un atto nel quale dichiara la propria intenzione di promuovere il procedimento arbitrale, propone la domanda e procede, per quanto le spetta, alla nomina degli arbitri.
