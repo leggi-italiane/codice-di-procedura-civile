@@ -755,6 +755,7 @@
 - [Art. 734.](art-734.md)
 - [Art. 735.](art-735.md)
 - [Art. 736.](art-736.md)
+- [Art. 736-bis.](art-736-bis.md)
 - [Art. 737.](art-737.md)
 - [Art. 738.](art-738.md)
 - [Art. 739.](art-739.md)
