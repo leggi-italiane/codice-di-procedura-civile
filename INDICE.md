@@ -621,6 +621,7 @@
 - [Art. 616.](art-616.md)
 - [Art. 617.](art-617.md)
 - [Art. 618.](art-618.md)
+- [Art. 618-bis.](art-618-bis.md)
 - [Art. 619.](art-619.md)
 - [Art. 620.](art-620.md)
 - [Art. 621.](art-621.md)
