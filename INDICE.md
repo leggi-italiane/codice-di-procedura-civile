@@ -188,6 +188,7 @@
 - [Art. 186.](art-186.md)
 - [Art. 186-bis.](art-186-bis.md)
 - [Art. 186-ter.](art-186-ter.md)
+- [Art. 186-quater.](art-186-quater.md)
 - [Art. 187.](art-187.md)
 - [Art. 188.](art-188.md)
 - [Art. 189.](art-189.md)
