@@ -739,6 +739,7 @@
 - [Art. 718.](art-718.md)
 - [Art. 719.](art-719.md)
 - [Art. 720.](art-720.md)
+- [Art. 720-bis.](art-720-bis.md)
 - [Art. 721.](art-721.md)
 - [Art. 722.](art-722.md)
 - [Art. 723.](art-723.md)
