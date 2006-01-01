@@ -2,7 +2,7 @@
 
 (Ordinanza per il pagamento di somme non contestate).
 
-Su istanza di parte il giudice istruttore puo' disporre, fino al momento della precisazione delle conclusioni, il pagamento delle somme non contestate dalle parti costituite.
+Su istanza di parte il giudice istruttore puo' disporre, fino al momento della precisazione delle conclusioni, il pagamento delle somme non contestate dalle parti costituite. Se l'istanza e' proposta fuori dall'udienza il giudice dispone la comparizione delle parti ed assegna il termine per la notificazione.
 
 L'ordinanza costituisce titolo esecutivo e conserva la sua efficacia in caso di estinzione del processo.
 

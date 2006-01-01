@@ -2,7 +2,7 @@
 
 (Termini per comparire).
 
-Tra il giorno della notificazione della citazione e quello dell'udienza di comparizione debbono intercorrere termini liberi non minori di sessanta giorni se il luogo della notificazione si trova in Italia e di centoventi giorni se si trova all'estero.
+Tra il giorno della notificazione della citazione e quello dell'udienza di comparizione debbono intercorrere termini liberi non minori di novanta giorni se il luogo della notificazione si trova in Italia e di centocinquanta giorni se si trova all'estero.
 
 Nelle cause che richiedono pronta spedizione il presidente puo', su istanza dell'attore e con decreto motivato in calce dell'atto originale e delle copie della citazione, abbreviare fino alla meta' i termini indicati dal primo comma.
 

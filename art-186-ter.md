@@ -2,7 +2,7 @@
 
 (Istanza di ingiunzione).
 
-Fino al momento della precisazione delle conclusioni, quando ricorrano i presupposti di cui all'articolo 633, primo comma, numero 1), e secondo comma, e di cui all'articolo 634, la parte puo' chiedere al giudice istruttore, in ogni stato del processo, di pronunciare con ordinanza ingiunzione di pagamento o di consegna.
+Fino al momento della precisazione delle conclusioni, quando ricorrano i presupposti di cui all'articolo 633, primo comma, numero 1), e secondo comma, e di cui all'articolo 634, la parte puo' chiedere al giudice istruttore, in ogni stato del processo, di pronunciare con ordinanza ingiunzione di pagamento o di consegna. Se l'istanza e' proposta fuori dall'udienza il giudice dispone la comparizione delle parti ed assegna il termine per la notificazione.
 
 L'ordinanza deve contenere i provvedimenti previsti dall'articolo 641, ultimo comma, ed e' dichiarata provvisoriamente esecutiva ove ricorrano i presupposti di cui all'articolo 642, nonche', ove la controparte non sia rimasta contumace, quelli di cui all'articolo 648, primo comma. La provvisoria esecutorieta' non puo' essere mai disposta ove la controparte abbia disconosciuto la scrittura privata prodotta contro di lei o abbia proposto querela di falso contro l'atto pubblico.
 
