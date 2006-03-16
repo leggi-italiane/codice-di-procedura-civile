@@ -734,6 +734,7 @@
 - [Art. 708.](art-708.md)
 - [Art. 709.](art-709.md)
 - [Art. 709-bis.](art-709-bis.md)
+- [Art. 709-ter.](art-709-ter.md)
 - [Art. 710.](art-710.md)
 - [Art. 711.](art-711.md)
 - [Art. 712.](art-712.md)
