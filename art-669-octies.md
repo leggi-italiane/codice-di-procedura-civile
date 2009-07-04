@@ -14,6 +14,8 @@ Nel caso in cui la controversia sia oggetto di compromesso o di clausola comprom
 
 Le disposizioni di cui al presente articolo e al primo comma dell'articolo 669-novies non si applicano ai provvedimenti di urgenza emessi ai sensi dell'articolo 700 e agli altri provvedimenti cautelari idonei ad anticipare gli effetti della sentenza di merito, previsti dal codice civile o da leggi speciali, nonche' ai provvedimenti emessi a seguito di denunzia di nuova opera o di danno temuto ai sensi dell'articolo 688, ma ciascuna parte puo' iniziare il giudizio di merito.
 
-L'estinzione del giudizio di merito non determina l'inefficacia dei provvedimenti di cui al primo comma, anche quando la relativa domanda e' stata proposta in corso di causa.
+Il giudice, quando emette uno dei provvedimenti di cui al sesto comma prima dell'inizio della causa di merito, provvede sulle spese del procedimento cautelare.
+
+L'estinzione del giudizio di merito non determina l'inefficacia dei provvedimenti di cui al sesto comma, anche quando la relativa domanda e' stata proposta in corso di causa.
 
 L'autorita' del provvedimento cautelare non e' invocabile in un diverso processo.
