@@ -2,7 +2,7 @@
 
 (Delega delle operazioni di vendita).
 
-Il giudice dell'esecuzione, con l'ordinanza con la quale provvede sull'istanza di vendita ai sensi dell'articolo 569, terzo comma, puo', sentiti gli interessati, delegare ad un notaio avente preferibilmente sede nel circondario o a un avvocato ovvero a un commercialista, iscritti nei relativi elenchi di cui all'articolo 179-ter delle disposizioni di attuazione del presente codice, il compimento delle operazioni di vendita secondo le modalita' indicate al terzo comma del medesimo articolo 569. Con la medesima ordinanza il giudice stabilisce il termine per lo svolgimento delle operazioni delegate, le modalita' della pubblicita', il luogo di presentazione delle offerte ai sensi dell'articolo 571 e il luogo ove si procede all'esame delle offerte, alla gara tra gli offerenti e alle operazioni dell'eventuale incanto.
+Il giudice dell'esecuzione, con l'ordinanza con la quale provvede sull'istanza di vendita ai sensi dell'articolo 569, terzo comma, puo', sentiti gli interessati, delegare ad un notaio avente preferibilmente sede nel circondario o a un avvocato ovvero a un commercialista, iscritti nei relativi elenchi di cui all'articolo 179-ter delle disposizioni di attuazione del presente codice, il compimento delle operazioni di vendita secondo le modalita' indicate al terzo comma del medesimo articolo 569. Con la medesima ordinanza il giudice stabilisce il termine per lo svolgimento delle operazioni delegate, le modalita' della pubblicita', il luogo di presentazione delle offerte ai sensi dell'articolo 571 e il luogo ove si procede all'esame delle offerte, alla gara tra gli offerenti e alle operazioni dell'eventuale incanto.Si applica l'articolo 569, quarto comma.
 
 Il professionista delegato provvede:
 
