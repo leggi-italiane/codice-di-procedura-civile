@@ -15,3 +15,5 @@ Il giudice, terminate le operazioni di consulenza, con decreto comunicato alle p
 In assenza di contestazione, il giudice, se non procede ai sensi dell'articolo 196, con decreto pronunciato fuori udienza entro trenta giorni dalla scadenza del termine previsto dal comma precedente omologa l'accertamento del requisito sanitario secondo le risultanze probatorie indicate nella relazione del consulente tecnico dell'ufficio provvedendo sulle spese. Il decreto, non impugnabile ne' modificabile, e' notificato agli enti competenti, che provvedono, subordinatamente alla verifica di tutti gli ulteriori requisiti previsti dalla normativa vigente, al pagamento delle relative prestazioni, entro 120 giorni.
 
 Nei casi di mancato accordo la parte che abbia dichiarato di contestare le conclusioni del consulente tecnico dell'ufficio deve depositare, presso il giudice di cui al comma primo, entro il termine perentorio di trenta giorni dalla formulazione della dichiarazione di dissenso, il ricorso introduttivo del giudizio, specificando, a pena di inammissibilita', i motivi della contestazione.
+
+La sentenza che definisce il giudizio previsto dal comma precedente e' inappellabile.
