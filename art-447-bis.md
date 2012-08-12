@@ -2,7 +2,7 @@
 
 (Norme applicabili alle controversie in materia di locazione, di comodato e di affitto)
 
-Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414, 415, 416, 417, 418, 419, 420, 421, primo comma, 422, 423, primo e terzo comma, 424, 425, 426, 427, 428, 429, primo e secondo comma, 430, 433, 434, 435, 436, 437, 438, 439, 440, 441, in quanto applicabili.
+Le controversie in materia di locazione e di comodato di immobili urbani e quelle di affitto di aziende sono disciplinate dagli articoli 414, 415, 416, 417, 418, 419, 420, 421, primo comma, 422, 423, primo e terzo comma, 424, 425, 426, 427, 428, 429, primo e secondo comma, 430, 433, 434, 435, 436, 436-bis, 437, 438, 439, 440, 441, in quanto applicabili.
 
 PERIODO SOPPRESSO DAL D.LGS. 19 FEBBRAIO 1998, N. 51. Sono nulle le clausole di deroga alla competenza.
 
