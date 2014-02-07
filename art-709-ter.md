@@ -2,9 +2,7 @@
 
 (Soluzione delle controversie e provvedimenti in caso di inadempienze o violazioni).
 
-Per la soluzione delle controversie insorte tra i genitori in ordine all'esercizio della potesta' genitoriale o delle modalita' dell'affidamento e' competente il giudice del procedimento in corso.
-
-Per i procedimenti di cui all'articolo 710 e' competente il tribunale del luogo di residenza del minore.
+Per la soluzione delle controversie insorte tra i genitori in ordine all'esercizio della responsabilita' genitoriale o delle modalita' dell'affidamento e' competente il giudice del procedimento in corso. Per i procedimenti di cui all'articolo 710 e' competente il tribunale del luogo di residenza del minore.
 
 A seguito del ricorso, il giudice convoca le parti e adotta i provvedimenti opportuni. In caso di gravi inadempienze o di atti che comunque arrechino pregiudizio al minore od ostacolino il corretto svolgimento delle modalita' dell'affidamento, puo' modificare i provvedimenti in vigore e puo', anche congiuntamente:
 
