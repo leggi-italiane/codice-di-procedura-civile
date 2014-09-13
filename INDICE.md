@@ -185,6 +185,7 @@
 - [Art. 181.](art-181.md)
 - [Art. 182.](art-182.md)
 - [Art. 183.](art-183.md)
+- [Art. 183-bis](art-183-bis.md)
 - [Art. 184.](art-184.md)
 - [Art. 185.](art-185.md)
 - [Art. 185-bis.](art-185-bis.md)
