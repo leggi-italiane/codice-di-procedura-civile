@@ -663,6 +663,7 @@
 - [Art. 629.](art-629.md)
 - [Art. 630.](art-630.md)
 - [Art. 631.](art-631.md)
+- [Art. 631-bis.](art-631-bis.md)
 - [Art. 632.](art-632.md)
 - [Art. 633.](art-633.md)
 - [Art. 634.](art-634.md)
