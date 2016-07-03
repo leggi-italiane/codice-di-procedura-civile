@@ -616,6 +616,7 @@
 - [Art. 588.](art-588.md)
 - [Art. 589.](art-589.md)
 - [Art. 590.](art-590.md)
+- [Art. 590-bis.](art-590-bis.md)
 - [Art. 591.](art-591.md)
 - [Art. 591-bis.](art-591-bis.md)
 - [Art. 591-ter.](art-591-ter.md)
