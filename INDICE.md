@@ -395,6 +395,7 @@
 - [Art. 379.](art-379.md)
 - [Art. 380.](art-380.md)
 - [Art. 380-bis](art-380-bis.md)
+- [Art. 380-bis.1.](art-380-bis.1.md)
 - [Art. 380-ter](art-380-ter.md)
 - [Art. 382.](art-382.md)
 - [Art. 383.](art-383.md)

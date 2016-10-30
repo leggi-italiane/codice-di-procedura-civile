@@ -2,13 +2,13 @@
 
 (Correzione degli errori materiali e revocazione delle sentenze della Corte di Cassazione)
 
-Se la sentenza o l'ordinanza pronunciata ai sensi dell'articolo 375, primo comma, numeri 4) e 5), pronunciata dalla Corte di Cassazione e' affetta da errore materiale o di calcolo ai sensi dell'articolo 287 ovvero da errore di fatto ai sensi dell'articolo 395, numero 4), la parte interessata puo' chiederne la correzione o la revocazione con ricorso ai sensi degli articoli 365 e seguenti da notificare entro il termine perentorio di sessanta giorni dalla notificazione della sentenza, ovvero di un anno dalla pubblicazione della sentenza stessa.
+Se la sentenza o l'ordinanza pronunciata dalla Corte di cassazione e' affetta da errore materiale o di calcolo ai sensi dell'articolo 287, ovvero da errore di fatto ai sensi dell'articolo 395, numero 4), la parte interessata puo' chiederne la correzione o la revocazione con ricorso ai sensi degli articoli 365 e seguenti. La correzione puo' essere chiesta, e puo' essere rilevata d'ufficio dalla Corte, in qualsiasi tempo. La revocazione puo' essere chiesta entro il termine perentorio di sessanta giorni dalla notificazione ovvero di sei mesi dalla pubblicazione del provvedimento.
 
-La Corte decide sul ricorso in camera di consiglio nell'osservanza delle disposizioni di cui all'articolo 380-bis.
+Sulla correzione la Corte pronuncia nell'osservanza delle disposizioni di cui all'articolo 380-bis, primo e secondo comma.
 
 Sul ricorso per correzione dell'errore materiale pronuncia con ordinanza.
 
-Sul ricorso per revocazione pronuncia con ordinanza se lo dichiara inammissibile, altrimenti rinvia alla pubblica udienza.
+Sul ricorso per revocazione, anche per le ipotesi regolate dall'articolo 391-ter, la Corte pronuncia nell'osservanza delle disposizioni di cui all'articolo 380-bis, primo e secondo comma, se ritiene l'inammissibilita', altrimenti rinvia alla pubblica udienza della sezione semplice.
 
 La pendenza del termine per la revocazione della sentenza della Corte di Cassazione non impedisce il passaggio il giudicato della sentenza impugnata con ricorso per cassazione respinto.
 
