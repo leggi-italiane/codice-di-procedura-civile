@@ -16,6 +16,7 @@
 - [Art. 13.](art-013.md)
 - [Art. 14.](art-014.md)
 - [Art. 15.](art-015.md)
+- [Art. 15-bis.](art-015-bis.md)
 - [Art. 17.](art-017.md)
 - [Art. 18.](art-018.md)
 - [Art. 19.](art-019.md)
