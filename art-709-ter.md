@@ -10,7 +10,7 @@ A seguito del ricorso, il giudice convoca le parti e adotta i provvedimenti oppo
 
 2) disporre il risarcimento dei danni, a carico di uno dei genitori, nei confronti del minore;
 
-3) disporre il risarcimento dei danni, a carico di uno dei genitori, nei confronti dell'altro;
+3) disporre il risarcimento dei danni a carico di uno dei genitori nei confronti dell'altro anche individuando la somma giornaliera dovuta per ciascun giorno di violazione o di inosservanza dei provvedimenti assunti dal giudice. Il provvedimento del giudice costituisce titolo esecutivo per il pagamento delle somme dovute per ogni violazione o inosservanza ai sensi dell'articolo 614-bis;
 
 4) condannare il genitore inadempiente al pagamento di una sanzione amministrativa pecuniaria, da un minimo di 75 euro a un massimo di 5.000 euro a favore della Cassa delle ammende.
 
