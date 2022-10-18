@@ -1,11 +1,7 @@
 ## Art. 348-bis
 
-Inammissibilita' dell'appello.
+(Inammissibilita' e manifesta infondatezza dell'appello).
 
-Fuori dei casi in cui deve essere dichiarata con sentenza l'inammissibilita' o l'improcedibilita' dell'appello, l'impugnazione e' dichiarata inammissibile dal giudice competente quando non ha una ragionevole probabilita' di essere accolta.
+Quando ravvisa che l'impugnazione e' inammissibile o manifestamente infondata, il giudice dispone la discussione orale della causa secondo quanto previsto dall'articolo 350-bis.
 
-Il primo comma non si applica quando:
-
-a) l'appello e' proposto relativamente a una delle cause di cui all'articolo 70, primo comma;
-
-b) l'appello e' proposto a norma dell'articolo 702-quater.
+Se e' proposta impugnazione incidentale, si provvede ai sensi del primo comma solo quando i presupposti ivi indicati ricorrono sia per l'impugnazione principale che per quella incidentale. In mancanza, il giudice procede alla trattazione di tutte le impugnazioni comunque proposte contro la sentenza.

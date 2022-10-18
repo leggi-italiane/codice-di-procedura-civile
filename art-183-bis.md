@@ -1,5 +1,5 @@
 ## Art. 183-bis
 
-(Passaggio dal rito ordinario al rito sommario di cognizione).
+(Passaggio dal rito ordinario al rito semplificato di cognizione).
 
-Nelle cause in cui il tribunale giudica in composizione monocratica, il giudice nell'udienza di trattazione, valutata la complessita' della lite e dell'istruzione probatoria, puo' disporre, previo contraddittorio anche mediante trattazione scritta, con ordinanza non impugnabile, che si proceda a norma dell'articolo 702-ter e invita le parti ad indicare, a pena di decadenza, nella stessa udienza i mezzi di prova, ivi compresi i documenti, di cui intendono avvalersi e la relativa prova contraria. Se richiesto, puo' fissare una nuova udienza e termine perentorio non superiore a quindici giorni per l'indicazione dei mezzi di prova e produzioni documentali e termine perentorio di ulteriori dieci giorni per le sole indicazioni di prova contraria.
+All'udienza di trattazione il giudice, valutata la complessita' della lite e dell'istruzione probatoria e sentite le parti, se rileva che in relazione a tutte le domande proposte ricorrono i presupposti di cui al primo comma dell'articolo 281-decies, dispone con ordinanza non impugnabile la prosecuzione del processo nelle forme del rito semplificato e si applica il comma quinto dell'articolo 281-duodecies.

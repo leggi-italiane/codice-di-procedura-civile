@@ -2,6 +2,6 @@
 
 (Decisione a seguito di trattazione scritta o mista).
 
-Il giudice, fatte precisare le conclusioni a norma dell'articolo 189, dispone lo scambio delle comparse conclusionali e delle memorie di replica a norma dell'articolo 190 e, quindi, deposita la sentenza in cancelleria entro trenta giorni dalla scadenza del termine per il deposito delle memorie di replica.
+Quando la causa e' matura per la decisione il giudice fissa davanti a se' l'udienza di rimessione della causa in decisione assegnando alle parti i termini di cui all'articolo 189. All'udienza trattiene la causa in decisione e la sentenza e' depositata entro i trenta giorni successivi.
 
-Se una delle parti lo richiede, il giudice, disposto lo scambio delle sole comparse conclusionali a norma dell'articolo 190, fissa l'udienza di discussione orale non oltre trenta giorni dalla scadenza del termine per il deposito delle comparse medesime; la sentenza e' depositata entro i trenta giorni successivi all'udienza di discussione.
+Se una delle parti lo richiede, il giudice, disposto lo scambio dei soli scritti difensivi a norma dell'articolo 189 numeri 1) e 2), fissa l'udienza di discussione orale non oltre trenta giorni dalla scadenza del termine per il deposito delle comparse conclusionali e la sentenza e' depositata entro trenta giorni.

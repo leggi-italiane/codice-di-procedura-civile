@@ -1,9 +1,9 @@
 ## Art. 380-bis
 
-(Procedimento per la decisione in camera di consiglio sull'inammissibilita' o sulla manifesta fondatezza o infondatezza del ricorso).
+(Procedimento per la decisione accelerata dei ricorsi inammissibili, improcedibili o manifestamente infondati).
 
-Nei casi previsti dall'articolo 375, primo comma, numeri 1) e 5), su proposta del relatore della sezione indicata nell'articolo 376, primo comma, il presidente fissa con decreto l'adunanza della Corte indicando se e' stata ravvisata un'ipotesi di inammissibilita', di manifesta infondatezza o di manifesta fondatezza del ricorso.
+Se non e' stata ancora fissata la data della decisione, il presidente della sezione o un consigliere da questo delegato puo' formulare una sintetica proposta di definizione del giudizio, quando ravvisa la inammissibilita', improcedibilita' o manifesta infondatezza del ricorso principale e di quello incidentale eventualmente proposto. La proposta e' comunicata ai difensori delle parti.
 
-Almeno venti giorni prima della data stabilita per l'adunanza, il decreto e' notificato agli avvocati delle parti, i quali hanno facolta' di presentare memorie non oltre cinque giorni prima.
+Entro quaranta giorni dalla comunicazione la parte ricorrente, con istanza sottoscritta dal difensore munito di una nuova procura speciale, puo' chiedere la decisione. In mancanza, il ricorso si intende rinunciato e la Corte provvede ai sensi dell'articolo 391.
 
-Se ritiene che non ricorrano le ipotesi previste dall'articolo 375, primo comma, numeri 1) e 5), la Corte in camera di consiglio rimette la causa alla pubblica udienza della sezione semplice.
+Se entro il termine indicato al secondo comma la parte chiede la decisione, la Corte procede ai sensi dell'articolo 380-bis.1 e quando definisce il giudizio in conformita' alla proposta applica il terzo e il quarto comma dell'articolo 96.

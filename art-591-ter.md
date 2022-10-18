@@ -2,4 +2,8 @@
 
 (Ricorso al giudice dell'esecuzione).
 
-Quando, nel corso delle operazioni di vendita, insorgono difficolta', il professionista delegato puo' rivolgersi al giudice dell'esecuzione, il quale provvede con decreto. Le parti e gli interessati possono proporre reclamo avverso il predetto decreto nonche' avverso gli atti del professionista delegato con ricorso allo stesso giudice, il quale provvede con ordinanza; il ricorso non sospende le operazioni di vendita salvo che il giudice, concorrendo gravi motivi, disponga la sospensione.Contro il provvedimento del giudice e' ammesso il reclamo ai sensi dell'articolo 669-terdecies.
+Quando nel corso delle operazioni di vendita insorgono difficolta', il professionista delegato puo' rivolgersi al giudice dell'esecuzione, il quale provvede con decreto.
+
+Avverso gli atti del professionista delegato e' ammesso reclamo delle parti e degli interessati, da proporre con ricorso al giudice dell'esecuzione nel termine perentorio di venti giorni dal compimento dell'atto o dalla sua conoscenza. Il ricorso non sospende le operazioni di vendita, salvo che il giudice dell'esecuzione, concorrendo gravi motivi, disponga la sospensione.
+
+Sul reclamo di cui al secondo comma, il giudice dell'esecuzione provvede con ordinanza, avverso la quale e' ammessa l'opposizione ai sensi dell'articolo 617.

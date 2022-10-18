@@ -1,5 +1,5 @@
 ## Art. 436-bis
 
-(Inammissibilita' dell'appello e pronuncia).
+(Inammissibilita', improcedibilita', manifesta fondatezza o infondatezza dell'appello).
 
-All'udienza di discussione si applicano gli articoli 348-bis e 348-ter.
+Nei casi previsti dagli articoli 348, 348-bis e 350, terzo comma, all'udienza di discussione il collegio, sentiti i difensori delle parti, pronuncia sentenza dando lettura del dispositivo e della motivazione redatta in forma sintetica, anche mediante esclusivo riferimento al punto di fatto o alla questione di diritto ritenuti risolutivi o mediante rinvio a precedenti conformi.
