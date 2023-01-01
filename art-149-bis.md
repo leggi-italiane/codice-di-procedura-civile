@@ -1,4 +1,4 @@
-149-bis. (Notificazione a mezzo posta elettronica certificata eseguita dall'ufficiale giudiziario ).
+149-bis. (Notificazione a mezzo posta elettronica certificata eseguita dall'ufficiale giudiziario).
 
 L'ufficiale giudiziario esegue la notificazione a mezzo posta elettronica certificata o servizio elettronico di recapito certificato qualificato, anche previa estrazione di copia informatica del documento cartaceo, quando il destinatario e' un soggetto per il quale la legge prevede l'obbligo di munirsi di un indirizzo di posta elettronica certificata o servizio elettronico di recapito certificato qualificato risultante dai pubblici elenchi oppure quando il destinatario ha eletto domicilio digitale ai sensi dell'articolo 3-bis, comma 1-bis, del codice dell'amministrazione digitale di cui al decreto legislativo 7 marzo 2005, n. 82.
 

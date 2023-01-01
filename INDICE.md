@@ -155,7 +155,7 @@
 - [Art. 147.](art-147.md)
 - [Art. 148.](art-148.md)
 - [Art. 149.](art-149.md)
-- [149-bis. (Notificazione a mezzo posta elettronica certificata eseguita dall'ufficiale giudiziario ).](art-149-bis.md)
+- [149-bis. (Notificazione a mezzo posta elettronica certificata eseguita dall'ufficiale giudiziario).](art-149-bis.md)
 - [Art. 150.](art-150.md)
 - [Art. 151.](art-151.md)
 - [Art. 152.](art-152.md)
