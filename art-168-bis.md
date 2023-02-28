@@ -10,4 +10,4 @@ Subito dopo la designazione del giudice istruttore il cancelliere iscrive la cau
 
 Se nel giorno fissato per la comparizione il giudice istruttore designato non tiene udienza, la comparizione delle parti e' d'ufficio rimandata all'udienza immediatamente successiva tenuta dal giudice designato.
 
-Il giudice istruttore puo' differire, con decreto da emettere entro cinque giorni dalla presentazione del fascicolo, la data della prima udienza fino ad un massimo di quarantacinque giorni. In tal caso il cancelliere comunica alle parti costituite la nuova data della prima udienza. PERIODO SOPPRESSO DAL D.L. 7 OTTOBRE 1994, N. 571, CONVERTITO CON MODIFICAZIONI DALLA L.6 DICEMBRE 1994, N. 673.
+COMMA ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149 COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197.
