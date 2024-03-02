@@ -2,11 +2,7 @@
 
 (Consulenza tecnica preventiva ai fini della composizione della lite).
 
-L'espletamento di una consulenza tecnica, in via preventiva, puo' essere richiesto anche al di fuori delle condizioni di cui al primo comma dell'articolo 696, ai fini dell'accertamento e della relativa determinazione dei crediti derivanti dalla mancata o inesatta esecuzione di obbligazioni contrattuali o da fatto illecito.
-
-Il giudice procede a norma del terzo comma del medesimo articolo 696.
-
-Il consulente, prima di provvedere al deposito della relazione, tenta, ove possibile, la conciliazione delle parti.
+L'espletamento di una consulenza tecnica, in via preventiva, puo' essere richiesto anche al di fuori delle condizioni di cui al primo comma dell'articolo 696, ai fini dell'accertamento e della relativa determinazione dei crediti derivanti dalla mancata o inesatta esecuzione di obbligazioni contrattuali o da fatto illecito. Il giudice procede a norma del terzo comma del medesimo articolo 696. Il consulente, prima di provvedere al deposito della relazione, tenta, ove possibile, la conciliazione delle parti.
 
 Se le parti si sono conciliate, si forma processo verbale della conciliazione.
 
