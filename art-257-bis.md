@@ -8,11 +8,11 @@ Il giudice, con il provvedimento di cui al primo comma, dispone che la parte che
 
 Il testimone rende la deposizione compilando il modello di testimonianza in ogni sua parte, con risposta separata a ciascuno dei quesiti, e precisa quali sono quelli cui non e' in grado di rispondere, indicandone la ragione.
 
-Il testimone sottoscrive la deposizione apponendo la propria firma autenticata su ciascuna delle facciate del foglio di testimonianza, che spedisce in busta chiusa con plico raccomandato o consegna alla cancelleria del giudice.
+Il testimone sottoscrive la deposizione apponendo la propria firma autenticata su ciascuna delle facciate del foglio di testimonianza o apponendo al documento informatico la propria firma digitale e la trasmette al difensore, il quale la deposita nel fascicolo d'ufficio.
 
 Quando il testimone si avvale della facolta' d'astensione di cui all'articolo 249, ha l'obbligo di compilare il modello di testimonianza, indicando le complete generalita' e i motivi di astensione.
 
-Quando il testimone non spedisce o non consegna le risposte scritte nel termine stabilito, il giudice puo' condannarlo alla pena pecuniaria di cui all'articolo 255, primo comma.
+Quando il testimone non trasmette le risposte scritte nel termine stabilito, il giudice puo' condannarlo alla pena pecuniaria di cui all'articolo 255, primo comma.
 
 Quando la testimonianza ha ad oggetto documenti di spesa gia' depositati dalle parti, essa puo' essere resa mediante dichiarazione sottoscritta dal testimone e trasmessa al difensore della parte nel cui interesse la prova e' stata ammessa, senza il ricorso al modello di cui al secondo comma.
 

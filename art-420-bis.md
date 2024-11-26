@@ -6,4 +6,4 @@ Quando per la definizione di una controversia di cui all'articolo 409 e' necessa
 
 La sentenza e' impugnabile soltanto con ricorso immediato per cassazione da proporsi entro sessanta giorni dalla comunicazione dell'avviso di deposito della sentenza.
 
-Copia del ricorso per cassazione deve, a pena di inammissibilita' del ricorso, essere depositata presso la cancelleria del giudice che ha emesso la sentenza impugnata entro venti giorni dalla notificazione del ricorso alle altre parti; il processo e' sospeso dalla data del deposito.
+Copia del ricorso per cassazione deve, a pena di inammissibilita' del ricorso, essere depositata nel fascicolo d'ufficio contenente la sentenza impugnata entro venti giorni dalla notificazione del ricorso alle altre parti; il processo e' sospeso dalla data del deposito.

@@ -8,6 +8,6 @@ Le decisioni passate in giudicato il cui contenuto e' stato dichiarato dalla Cor
 
 2) l'equa indennita' eventualmente accordata dalla Corte europea ai sensi dell'articolo 41 della Convenzione non e' idonea a compensare le conseguenze della violazione.
 
-Il ricorso si propone nel termine di sessanta giorni dalla comunicazione o, in mancanza, dalla pubblicazione della sentenza della Corte europea ai sensi del regolamento della Corte stessa. Si applica l'articolo 391-ter, secondo comma.
+Il ricorso si propone nel termine di sessanta giorni dalla pubblicazione della sentenza definitiva della Corte europea ai sensi del regolamento della Corte stessa.. Si applica l'articolo 391-ter, secondo comma.
 
 L'accoglimento della revocazione non pregiudica i diritti acquisiti dai terzi di buona fede che non hanno partecipato al giudizio svoltosi innanzi alla Corte europea.

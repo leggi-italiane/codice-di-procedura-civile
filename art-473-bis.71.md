@@ -11,3 +11,5 @@ Nel caso di urgenza, il giudice, assunte ove occorra sommarie informazioni, puo'
 Contro il decreto con cui il giudice adotta l'ordine di protezione o rigetta il ricorso, ai sensi del secondo comma, ovvero conferma, modifica o revoca l'ordine di protezione precedentemente adottato nel caso di cui al terzo comma, e' ammesso reclamo al tribunale entro i termini previsti dal secondo comma dell'articolo 739. Il reclamo non sospende l'esecutivita' dell'ordine di protezione. Il tribunale provvede in camera di consiglio, in composizione collegiale, sentite le parti, con decreto motivato non impugnabile. Del collegio non fa parte il giudice che ha emesso il provvedimento impugnato.
 
 Per quanto non previsto dal presente articolo, si applicano al procedimento, in quanto compatibili, gli articoli 737 e seguenti.
+
+Quando la condotta pregiudizievole e' tenuta dalla parte che ha introdotto o nei confronti della quale e' stato introdotto uno dei procedimenti disciplinati dal capo III, sezione II del presente titolo, la domanda si propone al giudice davanti a cui pende la causa, che puo' assumere provvedimenti aventi i contenuti indicati nell'articolo 473-bis.70.

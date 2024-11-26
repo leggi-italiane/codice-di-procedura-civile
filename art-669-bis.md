@@ -2,4 +2,4 @@
 
 (Forma della domanda)
 
-La domanda si propone con ricorso depositato nella cancelleria del giudice competente.
+La domanda si propone con ricorso al giudice competente.

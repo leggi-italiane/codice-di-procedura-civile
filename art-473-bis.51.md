@@ -4,7 +4,9 @@
 
 La domanda congiunta relativa ai procedimenti di cui all'articolo 473-bis.47 si propone con ricorso al tribunale del luogo di residenza o di domicilio dell'una o dell'altra parte.
 
-Il ricorso e' sottoscritto anche dalle parti e contiene le indicazioni di cui all'articolo 473- bis.12, primo comma, numeri 1), 2), 3) e 5), e secondo comma, e quelle relative alle disponibilita' reddituali e patrimoniali dell'ultimo triennio e degli oneri a carico delle parti, nonche' le condizioni inerenti alla prole e ai rapporti economici. Con il ricorso le parti possono anche regolamentare, in tutto o in parte, i loro rapporti patrimoniali. Se intendono avvalersi della facolta' di sostituire l'udienza con il deposito di note scritte, devono farne richiesta nel ricorso, dichiarando di non volersi riconciliare e depositando i documenti di cui all'articolo 473-bis.13, terzo comma.
+Il ricorso e' sottoscritto anche dalle parti e contiene le indicazioni di cui all'articolo 473- bis.12, primo e secondo comma, e quelle relative alle disponibilita' reddituali e patrimoniali dell'ultimo triennio e degli oneri a carico delle parti, nonche' le condizioni inerenti alla prole e ai rapporti economici.
+
+Con il ricorso le parti possono anche regolamentare, in tutto o in parte, i loro rapporti patrimoniali. Se intendono avvalersi della facolta' di sostituire l'udienza con il deposito di note scritte, devono farne richiesta nel ricorso, dichiarando di non volersi riconciliare e depositando i documenti di cui all'articolo 473-bis.12, terzo comma.
 
 A seguito del deposito, il presidente fissa l'udienza per la comparizione delle parti davanti al giudice relatore e dispone la trasmissione degli atti al pubblico ministero, il quale esprime il proprio parere entro tre giorni prima della data dell'udienza.
 

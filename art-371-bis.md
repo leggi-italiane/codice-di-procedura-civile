@@ -2,4 +2,4 @@
 
 (Deposito dell'atto di integrazione del contraddittorio)
 
-Qualora la Corte abbia ordinato l'integrazione del contraddittorio, assegnando alle parti un termine perentorio per provvedervi, il ricorso notificato, contenente nell'intestazione le parole "atto di integrazione del contradditorio", deve essere depositato nella Cancelleria della Corte stessa, a pena di improcedibilita', entro venti giorni dalla scadenza del termine assegnato.
+Qualora la Corte abbia ordinato l'integrazione del contraddittorio, assegnando alle parti un termine perentorio per provvedervi, il ricorso notificato, contenente nell'intestazione le parole "atto di integrazione del contradditorio", deve essere depositato ..., a pena di improcedibilita', entro venti giorni dalla scadenza del termine assegnato.

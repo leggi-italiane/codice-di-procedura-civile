@@ -8,4 +8,4 @@ L'ordinanza e' titolo esecutivo. Essa e' revocabile con la sentenza che definisc
 
 Se, dopo la pronuncia dell'ordinanza, il processo si estingue, l'ordinanza acquista l'efficacia della sentenza impugnabile sull'oggetto dell'istanza.
 
-L'ordinanza acquista l'efficacia della sentenza impugnabile sull'oggetto dell'istanza se la parte intimata non manifesta entro trenta giorni dalla sua pronuncia in udienza o dalla comunicazione, con ricorso notificato all'altra parte e depositato in cancelleria, la volonta' che sia pronunciata la sentenza.
+L'ordinanza acquista l'efficacia della sentenza impugnabile sull'oggetto dell'istanza se la parte intimata non manifesta entro trenta giorni dalla sua pronuncia in udienza o dalla comunicazione, con ricorso notificato all'altra parte e depositato ..., la volonta' che sia pronunciata la sentenza.

@@ -2,7 +2,7 @@
 
 (Nuove domande e nuovi mezzi di prova).
 
-Le decadenze previste dagli articoli 473-bis.14 e 473-bis.17 operano solo in riferimento alle domande aventi a oggetto diritti disponibili.
+Le decadenze previste dagli articoli 473-bis.14 , 473-bis.16 e 473-bis.17 operano solo in riferimento alle domande aventi a oggetto diritti disponibili.
 
 Le parti possono sempre introdurre nuove domande e nuovi mezzi di prova relativi all'affidamento e al mantenimento dei figli minori.
 

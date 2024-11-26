@@ -18,6 +18,6 @@ Il tribunale giudica in composizione collegiale:
 
 7) nelle cause di cui alla legge 13 aprile 1988, n. 117;
 
-7-bis) nelle cause di cui all'articolo 140-bis del codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206.
+7-bis) NUMERO SOPPRESSO DAL D.LGS. 31 OTTOBRE 2024, N. 164.
 
 Il tribunale giudica altresi' in composizione collegiale nei procedimenti in camera di consiglio disciplinati dagli articoli 737 e seguenti, salvo che sia altrimenti disposto.

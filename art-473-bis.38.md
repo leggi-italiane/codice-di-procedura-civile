@@ -2,7 +2,7 @@
 
 (Attuazione dei provvedimenti sull'affidamento).
 
-Per l'attuazione dei provvedimenti sull'affidamento del minore e per la soluzione delle controversie in ordine all'esercizio della responsabilita' genitoriale e' competente il giudice del procedimento in corso, che provvede in composizione monocratica.
+Per l'attuazione dei provvedimenti sull'affidamento del minore e per la soluzione delle controversie in ordine all'esercizio della responsabilita' genitoriale , se pende un procedimento avente ad oggetto la titolarita' o l'esercizio della stessa e' competente il giudice del procedimento in corso, che provvede in composizione monocratica.
 
 Se non pende un procedimento e' competente, in composizione monocratica, il giudice che ha emesso il provvedimento da attuare o, in caso di trasferimento del minore, quello individuato ai sensi dell'articolo 473-bis.11, primo comma. Quando e' instaurato successivamente tra le stesse parti un giudizio che ha ad oggetto la titolarita' o l'esercizio della responsabilita' genitoriale, il giudice dell'attuazione, anche d'ufficio, senza indugio e comunque entro quindici giorni adotta i provvedimenti urgenti che ritiene necessari nell'interesse del minore e trasmette gli atti al giudice di merito. I provvedimenti adottati conservano la loro efficacia fino a quando sono confermati, modificati o revocati con provvedimento emesso dal giudice del merito.
 
@@ -14,4 +14,4 @@ Il giudice puo' autorizzare l'uso della forza pubblica, con provvedimento motiva
 
 Nel caso in cui sussista pericolo attuale e concreto, desunto da circostanze specifiche e oggettive, di sottrazione del minore o di altre condotte che potrebbero pregiudicare l'attuazione del provvedimento, il giudice determina le modalita' di attuazione con decreto motivato, senza la preventiva convocazione delle parti. Con lo stesso decreto dispone la comparizione delle parti davanti a se' nei quindici giorni successivi, e all'udienza provvede con ordinanza.
 
-Avverso l'ordinanza pronunciata dal giudice ai sensi del presente articolo e' possibile proporre opposizione nelle forme dell'articolo 473-bis.12.
+Avverso l'ordinanza pronunciata dal giudice ai sensi del presente articolo e' possibile proporre opposizione nelle forme dell'articolo 473-bis.12 entro il termine perentorio di dieci giorni dalla pronuncia del provvedimento in udienza o dalla comunicazione o dalla notificazione se anteriore.

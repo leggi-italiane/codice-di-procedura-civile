@@ -1,8 +1,8 @@
 ## Art. 840-undecies
 
-(Impugnazione del decreto). .
+(Impugnazione del decreto).
 
-Contro il decreto di cui all'articolo 840-octies, quinto comma, puo' essere proposta opposizione con ricorso depositato presso la cancelleria del tribunale.
+Contro il decreto di cui all'articolo 840-octies, quinto comma, puo' essere proposta opposizione con ricorso depositato presso il tribunale.
 
 Il ricorso puo' essere proposto dal resistente, dal rappresentante comune degli aderenti e dagli avvocati di cui all'articolo 840-novies, sesto e settimo comma, nel termine perentorio di trenta giorni dalla comunicazione del provvedimento. Gli avvocati di cui al periodo precedente possono proporre motivi di opposizione relativi esclusivamente ai compensi e alle spese liquidati con il decreto impugnato.
 
@@ -10,7 +10,7 @@ Il ricorso non sospende l'esecuzione del decreto, fatta salva la facolta' del tr
 
 a) l'indicazione del tribunale competente;
 
-b) le generalita' del ricorrente e l'elezione del domicilio nel comune in cui ha sede il giudice adito;
+b) le generalita' del ricorrente e l'elezione del domicilio nel comune in cui ha sede il giudice adito o il suo indirizzo di posta elettronica certificata risultante da pubblici elenchi o l'elezione di un domicilio digitale speciale;
 
 c) l'esposizione dei fatti e degli elementi di diritto su cui si basa l'opposizione, con le relative conclusioni.
 

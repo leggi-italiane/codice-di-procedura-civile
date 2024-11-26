@@ -10,7 +10,7 @@ L'improcedibilita' deve essere eccepita dal convenuto a pena di decadenza o rile
 
 La richiesta di espletamento dell'accertamento tecnico interrompe la prescrizione.
 
-Il giudice, terminate le operazioni di consulenza, con decreto comunicato alle parti, fissa un termine perentorio non superiore a trenta giorni, entro il quale le medesime devono dichiarare, con atto scritto depositato in cancelleria, se intendono contestare le conclusioni del consulente tecnico dell'ufficio.
+Il giudice, terminate le operazioni di consulenza, con decreto comunicato alle parti, fissa un termine perentorio non superiore a trenta giorni, entro il quale le medesime ..., se intendono contestare le conclusioni del consulente tecnico dell'ufficio , devono depositare la relativa dichiarazione.
 
 In assenza di contestazione, il giudice, se non procede ai sensi dell'articolo 196, con decreto pronunciato fuori udienza entro trenta giorni dalla scadenza del termine previsto dal comma precedente omologa l'accertamento del requisito sanitario secondo le risultanze probatorie indicate nella relazione del consulente tecnico dell'ufficio provvedendo sulle spese. Il decreto, non impugnabile ne' modificabile, e' notificato agli enti competenti, che provvedono, subordinatamente alla verifica di tutti gli ulteriori requisiti previsti dalla normativa vigente, al pagamento delle relative prestazioni, entro 120 giorni.
 

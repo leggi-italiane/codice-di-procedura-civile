@@ -6,7 +6,9 @@ La domanda per l'azione di classe si propone con ricorso esclusivamente davanti 
 
 Il ricorso, unitamente al decreto di fissazione dell'udienza, e' pubblicato, a cura della cancelleria ed entro dieci giorni dal deposito del decreto, nell'area pubblica del portale dei servizi telematici gestito dal Ministero della giustizia, in modo da assicurare l'agevole reperibilita' delle informazioni in esso contenute.
 
-Il procedimento e' regolato dal rito sommario di cognizione di cui agli articoli 702-bis e seguenti ed e' definito con sentenza, resa nel termine di trenta giorni successivi alla discussione orale della causa. Non puo' essere disposto il mutamento del rito. Entro il termine di trenta giorni dalla prima udienza il tribunale decide con ordinanza sull'ammissibilita' della domanda, ma puo' sospendere il giudizio quando sui fatti rilevanti ai fini del decidere e' in corso un'istruttoria davanti a un'autorita' indipendente ovvero un giudizio davanti al giudice amministrativo. Restano ferme le disposizioni del decreto legislativo 19 gennaio 2017, n. 3.
+Il procedimento e' regolato dal rito semplificato di cognizione di cui agli articoli 281-decies e seguenti ed e' definito con sentenza, resa nel termine di trenta giorni successivi alla discussione orale della causa. Non puo' essere disposto il mutamento del rito. Entro il termine di trenta giorni dalla prima udienza il tribunale decide con ordinanza sull'ammissibilita' della domanda, ma puo' sospendere il giudizio quando sui fatti rilevanti ai fini del decidere e' in corso un'istruttoria davanti a un'autorita' indipendente ovvero un giudizio davanti al giudice amministrativo.
+
+Restano ferme le disposizioni del decreto legislativo 19 gennaio 2017, n. 3.
 
 La domanda e' dichiarata inammissibile:
 

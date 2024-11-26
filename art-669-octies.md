@@ -16,6 +16,6 @@ Le disposizioni di cui al presente articolo e al primo comma dell'articolo 669-n
 
 Il giudice, quando emette uno dei provvedimenti di cui al sesto comma prima dell'inizio della causa di merito, provvede sulle spese del procedimento cautelare.
 
-L'estinzione del giudizio di merito non determina l'inefficacia dei provvedimenti di cui al sesto comma, ne' dei provvedimenti cautelari di sospensione dell'efficacia delle deliberazioni assunte da qualsiasi organo di associazioni, fondazioni o societa', anche quando la relativa domanda e' stata proposta in corso di causa.
+L'estinzione del giudizio di merito non determina l'inefficacia dei provvedimenti di cui al sesto comma, ne' dei provvedimenti cautelari di sospensione dell'efficacia delle deliberazioni assunte da qualsiasi organo di associazioni, fondazioni , comitati, consorzi o societa', anche quando la relativa domanda e' stata proposta in corso di causa.
 
 L'autorita' del provvedimento cautelare non e' invocabile in un diverso processo.
