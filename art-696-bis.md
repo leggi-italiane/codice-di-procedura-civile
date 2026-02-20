@@ -13,3 +13,11 @@ Il processo verbale e' esente dall'imposta di registro.
 Se la conciliazione non riesce, ciascuna parte puo' chiedere che la relazione depositata dal consulente sia acquisita agli atti del successivo giudizio di merito.
 
 Si applicano gli articoli da 191 a 197, in quanto compatibili.
+
+Il conferimento dell'incarico al consulente o, se successivo, il giuramento di quest'ultimo determina la sospensione del procedimento fino al deposito del processo verbale di cui al secondo comma o della consulenza tecnica di ufficio e, comunque, per un periodo non superiore a sei mesi. La sospensione non impedisce l'espletamento della consulenza.
+
+.
+
+Il procedimento e' definito con il decreto di cui al terzo comma o con il deposito della consulenza tecnica di ufficio e il giudice provvede successivamente alla liquidazione dell'onorario e delle spese dell'ausiliario.
+
+.
